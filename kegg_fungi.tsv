@@ -1,0 +1,205 @@
+T_number	org_code	name	taxonomy
+T00005	sce	Saccharomyces cerevisiae (budding yeast)	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T08138	seub	Saccharomyces eubayanus	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T08193	spao	Saccharomyces paradoxus	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T00167	ago	Eremothecium gossypii	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T02237	erc	Eremothecium cymbalariae	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T01025	kla	Kluyveromyces lactis	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T05269	kmx	Kluyveromyces marxianus	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T01117	lth	Lachancea thermotolerans	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T01049	vpo	Vanderwaltozyma polyspora	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T01118	zro	Zygosaccharomyces rouxii	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T01024	cgr	Nakaseomyces glabratus	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T02233	ncs	Naumovozyma castellii	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T02234	ndi	Naumovozyma dairenensis	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T02235	tpf	Tetrapisispora phaffii	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T02489	tbl	Henningerozyma blattae	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T06981	tgb	Torulaspora globosa	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T02236	tdl	Torulaspora delbrueckii	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T02487	kaf	Kazachstania africana	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T08174	kng	Huiozyma naganishii	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T06976	zmk	Zygotorulaspora mrakii	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T08289	slud	Saccharomycodes ludwigii	Eukaryotes;Fungi;Ascomycetes;Saccharomycetes
+T01026	dha	Debaryomyces hansenii	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T01023	pic	Scheffersomyces stipitis	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T01150	pgu	Meyerozyma guilliermondii	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T03101	spaa	Spathaspora passalidarum	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T01116	lel	Lodderomyces elongisporus	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T10315	lbg	Lodderomyces beijingensis	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T00189	cal	Candida albicans	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T01115	ctp	Candida tropicalis	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T02488	cot	Candida orthopsilosis	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T01140	cdu	Candida dubliniensis	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T03099	cten	Yamadazyma tenuis	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T01149	clu	Clavispora lusitaniae ATCC 42720	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T05147	clus	Clavispora lusitaniae CBS 6936	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T04850	caur	Candidozyma auris	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T10743	asau	Australozyma saopauloensis	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T01092	ppa	Komagataella phaffii	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T06133	pkz	Pichia kudriavzevii	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T07002	bnn	Brettanomyces nanus	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T07183	bbrx	Brettanomyces bruxellensis	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T08137	opa	Ogataea parapolymorpha	Eukaryotes;Fungi;Ascomycetes;Pichiomycetes
+T01033	yli	Yarrowia lipolytica	Eukaryotes;Fungi;Ascomycetes;Dipodascomycetes
+T05270	slb	Sugiyamaella lignohabitans	Eukaryotes;Fungi;Ascomycetes;Dipodascomycetes
+T01034	ncr	Neurospora crassa	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03451	nte	Neurospora tetrasperma	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T01610	smp	Sordaria macrospora	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T01048	pan	Podospora anserina	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09795	pbel	Podospora bellae-mahoneyi	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09797	ppsd	Podospora pseudocomata	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09815	ppsp	Podospora pseudopauciseta	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09816	ppsa	Podospora pseudoanserina	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T02228	ttt	Thermothielavioides terrestris	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T02231	mtm	Thermothelomyces thermophilus	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03100	cthr	Thermochaetoides thermophila	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T10833	rthe	Remersonia thermophila	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T01027	mgr	Pyricularia oryzae	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T08194	ppei	Pyricularia pennisetigena	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09406	pgri	Pyricularia grisea	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03102	tmn	Phaeoacremonium minimum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T05555	ssck	Sporothrix schenckii	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T01038	fgr	Fusarium graminearum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03456	fpu	Fusarium pseudograminearum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09519	fpoa	Fusarium poae	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09539	fvn	Fusarium venenatum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T04869	fvr	Fusarium verticillioides	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T04882	fox	Fusarium oxysporum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T01612	nhe	Fusarium vanettenii	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09198	ffc	Fusarium falciforme	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09757	fkr	Fusarium keratoplasticum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09538	fmu	Fusarium musae	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T02991	tre	Trichoderma reesei QM6a	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T06031	trr	Trichoderma reesei RUT C-30	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T10217	tatv	Trichoderma atroviride	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T10296	tasp	Trichoderma asperellum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03104	maw	Metarhizium acridum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03107	maj	Metarhizium robertsii	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T10216	mbrn	Metarhizium brunneum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09407	pchm	Pochonia chlamydosporia	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T11247	uvi	Ustilaginoidea virens	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03108	cmt	Cordyceps militaris	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T09501	amus	Akanthomyces muscarius	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T05029	plj	Purpureocillium lilacinum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T08929	ptkz	Purpureocillium takamizusanense	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T11322	dcon	Drechmeria coniospora	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T02227	val	Verticillium alfalfae	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03450	vda	Verticillium dahliae	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T04796	cfj	Colletotrichum fioriniae	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T08561	clup	Colletotrichum lupini	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T08176	chig	Colletotrichum higginsianum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T10409	cdet	Colletotrichum destructivum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T06367	sapo	Scedosporium apiospermum	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T03103	ela	Eutypa lata	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T04924	pfy	Pestalotiopsis fici	Eukaryotes;Fungi;Ascomycetes;Sordariomycetes
+T01071	ssl	Sclerotinia sclerotiorum	Eukaryotes;Fungi;Ascomycetes;Leotiomycetes
+T01072	bfu	Botrytis cinerea (gray mold)	Eukaryotes;Fungi;Ascomycetes;Leotiomycetes
+T03105	mbe	Drepanopeziza brunnea	Eukaryotes;Fungi;Ascomycetes;Leotiomycetes
+T04865	psco	Mollisia scopiformis	Eukaryotes;Fungi;Ascomycetes;Leotiomycetes
+T04883	glz	Glarea lozoyensis	Eukaryotes;Fungi;Ascomycetes;Leotiomycetes
+T01016	ani	Aspergillus nidulans	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01017	afm	Aspergillus fumigatus	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01148	act	Aspergillus clavatus	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01070	nfi	Aspergillus fischeri	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01018	aor	Aspergillus oryzae	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01030	ang	Aspergillus niger (black aspergilli)	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01090	afv	Aspergillus flavus	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T08060	aluc	Aspergillus luchuensis	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T08080	ache	Aspergillus chevalieri	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T08081	apuu	Aspergillus puulaauensis	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01091	pcs	Penicillium rubens	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T04849	pdp	Penicillium digitatum	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T09521	pou	Penicillium oxalicum	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T11417	ppsf	Penicillium psychrofluorescens	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T06392	tmf	Talaromyces marneffei	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T06879	trg	Talaromyces rugulosus	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01114	cim	Coccidioides immitis	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01332	cpw	Coccidioides posadasii	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01132	ure	Uncinocarpus reesii	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01611	abe	Trichophyton benhamiae	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01615	tve	Trichophyton verrucosum	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T02230	pbl	Paracoccidioides lutzii Pb01	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T03549	pbn	Paracoccidioides brasiliensis	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T02229	aje	Histoplasma mississippiense	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T06540	bgh	Blastomyces gilchristii	Eukaryotes;Fungi;Ascomycetes;Eurotiomycetes
+T01161	pno	Parastagonospora nodorum	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T01613	pte	Pyrenophora teres	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T10215	ptrr	Pyrenophora tritici-repentis	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T03110	bze	Bipolaris zeicola	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T03124	bsc	Bipolaris sorokiniana	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T03125	bor	Bipolaris oryzae	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T05291	aalt	Alternaria alternata	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T10615	adac	Alternaria dauci	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T09445	arab	Ascochyta rabiei	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T02285	ztr	Zymoseptoria tritici	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T03109	pfj	Pseudocercospora fijiensis	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T08195	ffu	Fulvia fulva	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T09388	cbet	Cercospora beticola	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T03106	bcom	Baudoinia panamericana	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T03126	npa	Neofusicoccum parvum	Eukaryotes;Fungi;Ascomycetes;Dothideomycetes
+T01282	tml	Tuber melanosporum	Eukaryotes;Fungi;Ascomycetes;Pezizomycetes
+T00076	spo	Schizosaccharomyces pombe (fission yeast)	Eukaryotes;Fungi;Ascomycetes;Schizosaccharomycetes
+T09274	som	Schizosaccharomyces osmophilus (fission yeast)	Eukaryotes;Fungi;Ascomycetes;Schizosaccharomycetes
+T00243	cne	Cryptococcus deneoformans JEC21	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T01040	cnb	Cryptococcus deneoformans B-3501A	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T08175	cng	Cryptococcus neoformans var. grubii H99	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T02232	cgi	Cryptococcus gattii	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T09796	cdeu	Cryptococcus deuterogattii	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10966	cdec	Cryptococcus decagattii	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10981	cteg	Cryptococcus tetragattii	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T11001	cbas	Cryptococcus bacillisporus	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10265	cdep	Cryptococcus depauperatus	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10313	kmg	Kwoniella mangroviensis	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10314	kne	Kwoniella newhampshirensis	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10965	kdj	Kwoniella dejecticola	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10967	kbi	Kwoniella bestiolae	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10980	kpin	Kwoniella pini	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10982	ksh	Kwoniella shivajii	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T10999	ker	Kwoniella europaea	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T11156	ksn	Kwoniella shandongensis	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T11304	kbo	Kwoniella botswanensis	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T11323	kep	Kwoniella dendrophila	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T03139	tms	Tremella mesenterica	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T06566	tasa	Trichosporon asahii var. asahii	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T09540	ccac	Cutaneotrichosporon cavernicola	Eukaryotes;Fungi;Basidiomycetes;Tremellomycetes
+T01162	ppl	Postia placenta	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T04795	tvs	Trametes versicolor	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03133	dsq	Dichomitus squalens	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03128	pco	Phanerochaete carnosa	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03127	shs	Stereum hirsutum	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03455	hir	Heterobasidion irregulare	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03131	psq	Punctularia strigosozonata	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03129	adl	Auricularia subglabra	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03132	fme	Fomitiporia mediterranea	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03130	gtr	Gloeophyllum trabeum	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T09256	rsx	Rhizoctonia solani	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T01044	lbc	Laccaria bicolor	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T01275	cci	Coprinopsis cinerea (gray shag)	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03136	abp	Agaricus bisporus var. burnettii JB137-S8	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03140	abv	Agaricus bisporus var. bisporus H97	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T08288	pcub	Psilocybe cubensis (magic mushroom)	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T01089	mpr	Moniliophthora perniciosa	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03137	mrr	Moniliophthora roreri	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T08156	more	Marasmius oreades (fairy-ring mushroom)	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T01331	scm	Schizophyllum commune	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03134	cput	Coniophora puteana	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03135	sla	Serpula lacrymans	Eukaryotes;Fungi;Basidiomycetes;Agaricomycetes
+T03142	wse	Wallemia mellicola	Eukaryotes;Fungi;Basidiomycetes;Wallemiomycetes
+T03457	wic	Wallemia ichthyophaga	Eukaryotes;Fungi;Basidiomycetes;Wallemiomycetes
+T01021	uma	Mycosarcoma maydis	Eukaryotes;Fungi;Basidiomycetes;Ustilaginomycetes
+T03141	pfp	Pseudozyma flocculosa	Eukaryotes;Fungi;Basidiomycetes;Ustilaginomycetes
+T09331	sgra	Sporisorium graminicola	Eukaryotes;Fungi;Basidiomycetes;Ustilaginomycetes
+T01043	mgl	Malassezia globosa	Eukaryotes;Fungi;Basidiomycetes;Malasseziomycetes
+T06113	mrt	Malassezia restricta	Eukaryotes;Fungi;Basidiomycetes;Malasseziomycetes
+T06541	msym	Malassezia sympodialis	Eukaryotes;Fungi;Basidiomycetes;Malasseziomycetes
+T02226	pgr	Puccinia graminis	Eukaryotes;Fungi;Basidiomycetes;Pucciniomycetes
+T09180	ptrc	Puccinia triticina (wheat leaf rust)	Eukaryotes;Fungi;Basidiomycetes;Pucciniomycetes
+T09520	pstr	Puccinia striiformis f. sp. tritici (wheat yellow rust fungus)	Eukaryotes;Fungi;Basidiomycetes;Pucciniomycetes
+T03138	mlr	Melampsora larici-populina	Eukaryotes;Fungi;Basidiomycetes;Pucciniomycetes
+T00105	ecu	Encephalitozoon cuniculi	Eukaryotes;Fungi;Fungi incertae sedis;Microsporidia
+T02238	ein	Encephalitozoon intestinalis	Eukaryotes;Fungi;Fungi incertae sedis;Microsporidia
+T02287	ehe	Encephalitozoon hellem	Eukaryotes;Fungi;Fungi incertae sedis;Microsporidia
+T03458	ero	Encephalitozoon romaleae	Eukaryotes;Fungi;Fungi incertae sedis;Microsporidia
+T01614	nce	Vairimorpha ceranae	Eukaryotes;Fungi;Fungi incertae sedis;Microsporidia
+T10154	vnx	Vairimorpha necatrix	Eukaryotes;Fungi;Fungi incertae sedis;Microsporidia
+T10295	rie	Rhizophagus irregularis	Eukaryotes;Fungi;Fungi incertae sedis;Mucoromycota

@@ -1,0 +1,454 @@
+T_number	org_code	name	taxonomy
+T00003	mja	Methanocaldococcus jannaschii	Prokaryotes;Archaea;Methanobacteriota;Methanocaldococcus
+T00976	mfe	Methanocaldococcus fervens	Prokaryotes;Archaea;Methanobacteriota;Methanocaldococcus
+T01105	mvu	Methanocaldococcus vulcanius	Prokaryotes;Archaea;Methanobacteriota;Methanocaldococcus
+T01175	mfs	Methanocaldococcus sp. FS406-22	Prokaryotes;Archaea;Methanobacteriota;Methanocaldococcus
+T01234	mif	Methanocaldococcus infernus	Prokaryotes;Archaea;Methanobacteriota;Methanocaldococcus
+T03253	mjh	Methanocaldococcus bathoardescens	Prokaryotes;Archaea;Methanobacteriota;Methanocaldococcus
+T07631	mesg	Methanocaldococcus lauensis SG7	Prokaryotes;Archaea;Methanobacteriota;Methanocaldococcus
+T07808	mesa	Methanocaldococcus lauensis SG1	Prokaryotes;Archaea;Methanobacteriota;Methanocaldococcus
+T01510	mig	Methanotorris igneus	Prokaryotes;Archaea;Methanobacteriota;Methanotorris
+T00164	mmp	Methanococcus maripaludis S2	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T00491	mmq	Methanococcus maripaludis C5	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T00615	mmx	Methanococcus maripaludis C6	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T00553	mmz	Methanococcus maripaludis C7	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T01584	mmd	Methanococcus maripaludis X1	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T03692	mmak	Methanococcus maripaludis KA1	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T03693	mmao	Methanococcus maripaludis OS7	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T06430	mmad	Methanococcus maripaludis DSM 2067	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T00552	mae	Methanococcus aeolicus	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T00554	mvn	Methanococcus vannielii	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T01251	mvo	Methanococcus voltae	Prokaryotes;Archaea;Methanobacteriota;Methanococcus
+T01534	mok	Methanothermococcus okinawensis	Prokaryotes;Archaea;Methanobacteriota;Methanothermococcus
+T06169	metf	Methanofervidicoccus sp. A16	Prokaryotes;Archaea;Methanobacteriota;Methanofervidicoccus
+T00009	mth	Methanothermobacter thermautotrophicus	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T01297	mmg	Methanothermobacter marburgensis	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T04587	mwo	Methanothermobacter wolfeii	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T08102	mtee	Methanothermobacter tenebrarum	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T04009	metc	Methanothermobacter sp. CaT2	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T05328	mete	Methanothermobacter sp. EMTCatA1	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T05694	metz	Methanothermobacter sp. MT-2	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T06317	metk	Methanothermobacter sp. KEPCO-1	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T06420	mthm	Methanothermobacter sp. THM-1	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T07724	metj	Methanothermobacter sp. THM-2	Prokaryotes;Archaea;Methanobacteriota;Methanothermobacter
+T00313	mst	Methanosphaera stadtmanae	Prokaryotes;Archaea;Methanobacteriota;Methanosphaera
+T05504	metb	Methanosphaera sp. BMS	Prokaryotes;Archaea;Methanobacteriota;Methanosphaera
+T09686	meis	Methanosphaera sp. ISO3-F5	Prokaryotes;Archaea;Methanobacteriota;Methanosphaera
+T01166	mru	Methanobrevibacter ruminantium	Prokaryotes;Archaea;Methanobacteriota;Methanobrevibacter
+T00539	msi	Methanobrevibacter smithii	Prokaryotes;Archaea;Methanobacteriota;Methanobrevibacter
+T02687	meb	Methanobrevibacter sp. AbM4	Prokaryotes;Archaea;Methanobacteriota;Methanobrevibacter
+T04203	mmil	Methanobrevibacter millerae	Prokaryotes;Archaea;Methanobacteriota;Methanobrevibacter
+T04279	meye	Methanobrevibacter sp. YE315	Prokaryotes;Archaea;Methanobacteriota;Methanobrevibacter
+T04385	mol	Methanobrevibacter olleyae	Prokaryotes;Archaea;Methanobacteriota;Methanobrevibacter
+T07510	maro	Methanobrevibacter arboriphilus	Prokaryotes;Archaea;Methanobacteriota;Methanobrevibacter
+T08254	metv	Methanobrevibacter sp. TLL-48-HuF1	Prokaryotes;Archaea;Methanobacteriota;Methanobrevibacter
+T01437	mel	Methanobacterium lacus	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T01509	mew	Methanobacterium paludis	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T02957	meth	Methanobacterium sp. MB1	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T03396	mfc	Methanobacterium formicicum BRM9	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T03743	mfi	Methanobacterium formicicum DSM1535	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T04503	mcub	Methanobacterium congolense	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T05275	msub	Methanobacterium subterraneum	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T05317	metn	Methanobacterium sp. MZ-A1	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T05692	mett	Methanobacterium sp. BRmetb2	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T05745	meto	Methanobacterium sp. BAmetb5	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T07794	meme	Methanobacterium alkalithermotolerans	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T09214	mfeg	Methanobacterium ferruginis	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T10395	meer	Methanobacterium sp. ERen5	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T10862	mrid	Methanobacterium aridiramus	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T11310	meac	Methanobacterium sp. ACI-7	Prokaryotes;Archaea;Methanobacteriota;Methanobacterium
+T01351	mfv	Methanothermus fervidus	Prokaryotes;Archaea;Methanobacteriota;Methanothermus
+T00078	mka	Methanopyrus kandleri	Prokaryotes;Archaea;Methanobacteriota;Methanopyrus
+T00011	afu	Archaeoglobus fulgidus DSM 4304	Prokaryotes;Archaea;Methanobacteriota;Archaeoglobus
+T03231	afg	Archaeoglobus fulgidus DSM 8774	Prokaryotes;Archaea;Methanobacteriota;Archaeoglobus
+T01152	apo	Archaeoglobus profundus	Prokaryotes;Archaea;Methanobacteriota;Archaeoglobus
+T01451	ave	Archaeoglobus veneficus	Prokaryotes;Archaea;Methanobacteriota;Archaeoglobus
+T02642	ast	Archaeoglobus sulfaticallidus	Prokaryotes;Archaea;Methanobacteriota;Archaeoglobus
+T01172	fpl	Ferroglobus placidus	Prokaryotes;Archaea;Methanobacteriota;Ferroglobus
+T03507	gac	Geoglobus acetivorans	Prokaryotes;Archaea;Methanobacteriota;Geoglobus
+T03939	gah	Geoglobus ahangari	Prokaryotes;Archaea;Methanobacteriota;Geoglobus
+T00075	pfu	Pyrococcus furiosus DSM 3638	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T02183	pfi	Pyrococcus furiosus COM1	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T00014	pho	Pyrococcus horikoshii	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T00024	pab	Pyrococcus abyssi	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T01487	pyn	Pyrococcus sp. NA2	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T01543	pya	Pyrococcus yayanosii	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T02124	pys	Pyrococcus sp. ST04	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T04365	pyc	Pyrococcus kukulkanii	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T11319	pwe	Pyrococcus woesei	Prokaryotes;Archaea;Methanobacteriota;Pyrococcus
+T00226	tko	Thermococcus kodakarensis	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T00789	ton	Thermococcus onnurineus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T00920	tga	Thermococcus gammatolerans	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T00928	tsi	Thermococcus sibiricus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T01377	tba	Thermococcus barophilus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T01588	the	Thermococcus sp. 4557	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T01638	tha	Thermococcus sp. AM4	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T02169	thm	Thermococcus cleftensis	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T02800	tlt	Thermococcus litoralis	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T03005	ths	Thermococcus paralvinellae	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T03065	tnu	Thermococcus nautili	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T03421	teu	Thermococcus eurythermalis	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T04184	tgy	Thermococcus guaymasensis	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T04245	thv	Thermococcus sp. 2319x1	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T04536	tch	Thermococcus chitonophagus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T04728	tpep	Thermococcus peptonophilus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T04941	tpie	Thermococcus piezophilus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05047	tgg	Thermococcus gorgonarius	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05076	tce	Thermococcus celer	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05081	tbs	Thermococcus barossii	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05088	thh	Thermococcus sp. 5-4	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05103	tsl	Thermococcus siculi	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05104	ttd	Thermococcus thioreducens	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05153	tprf	Thermococcus profundus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05177	trl	Thermococcus radiotolerans	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05192	tpaf	Thermococcus pacificus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T05739	thy	Thermococcus sp. P6	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T07099	tic	Thermococcus indicus	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T07551	tcq	Thermococcus camini	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T07677	them	Thermococcus aciditolerans	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T08316	thei	Thermococcus argininiproducens	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T10933	tagg	Thermococcus aggregans	Prokaryotes;Archaea;Methanobacteriota;Thermococcus
+T03210	ppac	Palaeococcus pacificus	Prokaryotes;Archaea;Methanobacteriota;Palaeococcus
+T00271	mba	Methanosarcina barkeri Fusaro	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03838	mby	Methanosarcina barkeri MS	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03839	mbw	Methanosarcina barkeri Wiesmoor	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03914	mbar	Methanosarcina barkeri 227	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T04533	mbak	Methanosarcina barkeri 3	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T00080	mac	Methanosarcina acetivorans	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T00082	mma	Methanosarcina mazei Go1	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T02477	mmaz	Methanosarcina mazei Tuc01	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T04532	mmj	Methanosarcina mazei S-6	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T04626	mmac	Methanosarcina mazei C16	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03815	mvc	Methanosarcina vacuolata	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03821	mek	Methanosarcina sp. Kolksee	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03822	mls	Methanosarcina lacustris	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03850	metm	Methanosarcina sp. MTP4	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03851	mef	Methanosarcina sp. WH1	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03852	meq	Methanosarcina sp. WWM596	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03863	msj	Methanosarcina siciliae C2J	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03864	msz	Methanosarcina siciliae HI350	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03865	msw	Methanosarcina siciliae T4/M	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03892	mthr	Methanosarcina thermophila TM-1	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03891	mthe	Methanosarcina thermophila CHTI-55	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T03933	mhor	Methanosarcina horonobensis	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T05666	mfz	Methanosarcina flavescens	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T10775	mhab	Methanosarcina hadiensis	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T10855	metw	Methanosarcina sp. 795	Prokaryotes;Archaea;Methanobacteriota;Methanosarcina
+T00341	mbu	Methanococcoides burtonii	Prokaryotes;Archaea;Methanobacteriota;Methanococcoides
+T03913	mmet	Methanococcoides methylutens	Prokaryotes;Archaea;Methanobacteriota;Methanococcoides
+T08012	melo	Methanococcoides orientis	Prokaryotes;Archaea;Methanobacteriota;Methanococcoides
+T01211	mmh	Methanohalophilus mahii	Prokaryotes;Archaea;Methanobacteriota;Methanohalophilus
+T04572	mhaz	Methanohalophilus halophilus	Prokaryotes;Archaea;Methanobacteriota;Methanohalophilus
+T09768	mpot	Methanohalophilus portucalensis	Prokaryotes;Archaea;Methanobacteriota;Methanohalophilus
+T01261	mev	Methanohalobium evestigatum	Prokaryotes;Archaea;Methanobacteriota;Methanohalobium
+T01541	mzh	Methanosalsum zhilinae	Prokaryotes;Archaea;Methanobacteriota;Methanosalsum
+T02280	mpy	Methanolobus psychrophilus	Prokaryotes;Archaea;Methanobacteriota;Methanolobus
+T06665	mzi	Methanolobus zinderi	Prokaryotes;Archaea;Methanobacteriota;Methanolobus
+T09569	mmav	Methanolobus mangrovi	Prokaryotes;Archaea;Methanobacteriota;Methanolobus
+T09570	mseb	Methanolobus sediminis	Prokaryotes;Archaea;Methanobacteriota;Methanolobus
+T02418	mhz	Methanomethylovorans hollandica	Prokaryotes;Archaea;Methanobacteriota;Methanomethylovorans
+T09450	mehf	Methanimicrococcus hongohii	Prokaryotes;Archaea;Methanobacteriota;Methanimicrococcus
+T09451	mees	Methanimicrococcus stummii	Prokaryotes;Archaea;Methanobacteriota;Methanimicrococcus
+T00417	mtp	Methanothrix thermoacetophila	Prokaryotes;Archaea;Methanobacteriota;Methanothrix
+T01468	mcj	Methanothrix soehngenii	Prokaryotes;Archaea;Methanobacteriota;Methanothrix
+T01990	mhi	Methanothrix harundinacea	Prokaryotes;Archaea;Methanobacteriota;Methanothrix
+T00325	mhu	Methanospirillum hungatei	Prokaryotes;Archaea;Methanobacteriota;Methanospirillum
+T07306	mrtj	Methanospirillum purgamenti	Prokaryotes;Archaea;Methanobacteriota;Methanospirillum
+T11317	mlaa	Methanospirillum lacunae	Prokaryotes;Archaea;Methanobacteriota;Methanospirillum
+T11318	mstm	Methanospirillum stamsii	Prokaryotes;Archaea;Methanobacteriota;Methanospirillum
+T00472	mla	Methanocorpusculum labreanum	Prokaryotes;Archaea;Methanobacteriota;Methanocorpusculum
+T00477	mem	Methanoculleus marisnigri	Prokaryotes;Archaea;Methanobacteriota;Methanoculleus
+T02189	mbg	Methanoculleus bourgensis MS2	Prokaryotes;Archaea;Methanobacteriota;Methanoculleus
+T04314	mema	Methanoculleus bourgensis MAB1	Prokaryotes;Archaea;Methanobacteriota;Methanoculleus
+T07488	mchk	Methanoculleus chikugoensis	Prokaryotes;Archaea;Methanobacteriota;Methanoculleus
+T08553	msum	Methanoculleus submarinus	Prokaryotes;Archaea;Methanobacteriota;Methanoculleus
+T09536	mrc	Methanoculleus receptaculi	Prokaryotes;Archaea;Methanobacteriota;Methanoculleus
+T01312	mpi	Methanolacinia petrolearia	Prokaryotes;Archaea;Methanobacteriota;Methanolacinia
+T08358	mend	Methanoplanus endosymbiosus	Prokaryotes;Archaea;Methanobacteriota;Methanoplanus
+T09667	mefw	Methanochimaera problematica	Prokaryotes;Archaea;Methanobacteriota;Methanochimaera
+T08618	maqe	Methanofollis aquaemaris	Prokaryotes;Archaea;Methanobacteriota;Methanofollis
+T09788	mfk	Methanofollis formosanus	Prokaryotes;Archaea;Methanobacteriota;Methanofollis
+T08653	mou	Methanogenium organophilum	Prokaryotes;Archaea;Methanobacteriota;Methanogenium
+T09590	mesb	Methanogenium sp. S4BF	Prokaryotes;Archaea;Methanobacteriota;Methanogenium
+T08973	manq	Methanomicrobium antiquum	Prokaryotes;Archaea;Methanobacteriota;Methanomicrobium
+T00578	mbn	Methanoregula boonei	Prokaryotes;Archaea;Methanobacteriota;Methanoregula
+T02392	mfo	Methanoregula formicica	Prokaryotes;Archaea;Methanobacteriota;Methanoregula
+T09978	mesk	Methanoregula sp. SKADARSKE-2	Prokaryotes;Archaea;Methanobacteriota;Methanoregula
+T00823	mpl	Methanosphaerula palustris	Prokaryotes;Archaea;Methanobacteriota;Methanosphaerula
+T01142	mpd	Methanocella paludicola	Prokaryotes;Archaea;Methanobacteriota;Methanocella
+T01774	mez	Methanocella conradii	Prokaryotes;Archaea;Methanobacteriota;Methanocella
+T00526	rci	Methanocella arvoryzae	Prokaryotes;Archaea;Methanobacteriota;Methanocella
+T09964	mjk	Candidatus Methanospirare jalkutatii	Prokaryotes;Archaea;Methanobacteriota;Methanospirare
+T00038	hal	Halobacterium salinarum NRC-1	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T00662	hsl	Halobacterium salinarum R1	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T07949	hanr	Halobacterium salinarum NRC-34001	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T03878	hdl	Halobacterium sp. DL1	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T04202	hhb	Halobacterium hubeiense	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T07117	hags	Halobacterium sp. GSL-19	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T07284	habo	Halobacterium sp. BOL4-2	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T07823	hno	Halobacterium noricense	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T07867	hlu	Halobacterium litoreum	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T10641	hanx	Halobacterium sp. NMX12-1	Prokaryotes;Archaea;Methanobacteriota;Halobacterium
+T04517	halh	Halodesulfurarchaeum formicicum HTSR1	Prokaryotes;Archaea;Methanobacteriota;Halodesulfurarchaeum
+T04550	hhsr	Halodesulfurarchaeum formicicum HSR6	Prokaryotes;Archaea;Methanobacteriota;Halodesulfurarchaeum
+T03927	hsu	Halanaeroarchaeum sulfurireducens HSR2	Prokaryotes;Archaea;Methanobacteriota;Halanaeroarchaeum
+T04261	hsf	Halanaeroarchaeum sulfurireducens M27-SA2	Prokaryotes;Archaea;Methanobacteriota;Halanaeroarchaeum
+T09490	hahs	Halanaeroarchaeum sp. HSR-CO	Prokaryotes;Archaea;Methanobacteriota;Halanaeroarchaeum
+T06128	salr	Salarchaeum sp. JOR-1	Prokaryotes;Archaea;Methanobacteriota;Salarchaeum
+T06674	halr	Halarchaeum sp. CBA1220	Prokaryotes;Archaea;Methanobacteriota;Halarchaeum
+T01271	hje	Halalkalicoccus jeotgali	Prokaryotes;Archaea;Methanobacteriota;Halalkalicoccus
+T08074	hdo	Halococcus dombrowskii	Prokaryotes;Archaea;Methanobacteriota;Halococcus
+T08097	halx	Halorussus limi	Prokaryotes;Archaea;Methanobacteriota;Halorussus
+T08255	haxz	Halorussus gelatinilyticus	Prokaryotes;Archaea;Methanobacteriota;Halorussus
+T09338	hayc	Halorussus salilacus	Prokaryotes;Archaea;Methanobacteriota;Halorussus
+T09372	haxy	Halorussus vallis	Prokaryotes;Archaea;Methanobacteriota;Halorussus
+T02693	sali	Salinarchaeum sp. Harcht-Bsk1	Prokaryotes;Archaea;Methanobacteriota;Salinarchaeum
+T07444	saim	Salinarchaeum sp. IM2453	Prokaryotes;Archaea;Methanobacteriota;Salinarchaeum
+T07875	hara	Natranaeroarchaeum sulfidigenes	Prokaryotes;Archaea;Methanobacteriota;Natranaeroarchaeum
+T00211	hma	Haloarcula marismortui ATCC 43049	Prokaryotes;Archaea;Methanobacteriota;Haloarcula
+T07272	hsin	Haloarcula marismortui ATCC 33800	Prokaryotes;Archaea;Methanobacteriota;Haloarcula
+T01597	hhi	Haloarcula hispanica ATCC 33960	Prokaryotes;Archaea;Methanobacteriota;Haloarcula
+T02949	hhn	Haloarcula hispanica N601	Prokaryotes;Archaea;Methanobacteriota;Haloarcula
+T03645	hab	Haloarcula sp. CBA1115	Prokaryotes;Archaea;Methanobacteriota;Haloarcula
+T05292	hta	Haloarcula taiwanensis	Prokaryotes;Archaea;Methanobacteriota;Haloarcula
+T06489	halj	Haloarcula sp. JP-L23	Prokaryotes;Archaea;Methanobacteriota;Haloarcula
+T00971	hut	Halorhabdus utahensis	Prokaryotes;Archaea;Methanobacteriota;Halorhabdus
+T02781	hti	Halorhabdus tiamatea	Prokaryotes;Archaea;Methanobacteriota;Halorhabdus
+T06289	hala	Halorhabdus sp. CBA1104	Prokaryotes;Archaea;Methanobacteriota;Halorhabdus
+T09281	hasv	Halorhabdus sp. SVX81	Prokaryotes;Archaea;Methanobacteriota;Halorhabdus
+T09448	habn	Halorhabdus sp. BNX81	Prokaryotes;Archaea;Methanobacteriota;Halorhabdus
+T00982	hmu	Halomicrobium mukohataei	Prokaryotes;Archaea;Methanobacteriota;Halomicrobium
+T05947	halz	Halomicrobium mukohataei JP60	Prokaryotes;Archaea;Methanobacteriota;Halomicrobium
+T06261	hall	Halomicrobium sp. LC1Hm	Prokaryotes;Archaea;Methanobacteriota;Halomicrobium
+T07700	hazp	Halomicrobium sp. ZPS1	Prokaryotes;Archaea;Methanobacteriota;Halomicrobium
+T04693	hali	Halorientalis sp. IM1011	Prokaryotes;Archaea;Methanobacteriota;Halorientalis
+T05943	hsn	Halapricum salinum	Prokaryotes;Archaea;Methanobacteriota;Halapricum
+T07709	hds	Halapricum desulfuricans	Prokaryotes;Archaea;Methanobacteriota;Halapricum
+T06687	hrr	Halosimplex rubrum	Prokaryotes;Archaea;Methanobacteriota;Halosimplex
+T06697	hpel	Halosimplex pelagicum	Prokaryotes;Archaea;Methanobacteriota;Halosimplex
+T06959	hlt	Halosimplex litoreum	Prokaryotes;Archaea;Methanobacteriota;Halosimplex
+T05406	harc	Halococcoides cellulosivorans	Prokaryotes;Archaea;Methanobacteriota;Halococcoides
+T08478	ssai	Salinirubellus salinus	Prokaryotes;Archaea;Methanobacteriota;Salinirubellus
+T08090	haad	Halocatena salina	Prokaryotes;Archaea;Methanobacteriota;Halocatena
+T00279	nph	Natronomonas pharaonis	Prokaryotes;Archaea;Methanobacteriota;Natronomonas
+T02478	nmo	Natronomonas moolapensis	Prokaryotes;Archaea;Methanobacteriota;Natronomonas
+T07279	nho	Natronomonas halophila	Prokaryotes;Archaea;Methanobacteriota;Natronomonas
+T07280	nsal	Natronomonas salina	Prokaryotes;Archaea;Methanobacteriota;Natronomonas
+T00375	hwa	Haloquadratum walsbyi DSM 16790	Prokaryotes;Archaea;Methanobacteriota;Haloquadratum
+T01942	hwc	Haloquadratum walsbyi C23	Prokaryotes;Archaea;Methanobacteriota;Haloquadratum
+T01200	hvo	Haloferax volcanii DS2	Prokaryotes;Archaea;Methanobacteriota;Haloferax
+T06450	hale	Haloferax volcanii wsp1	Prokaryotes;Archaea;Methanobacteriota;Haloferax
+T08885	hln	Haloferax volcanii SVX82	Prokaryotes;Archaea;Methanobacteriota;Haloferax
+T02129	hme	Haloferax mediterranei	Prokaryotes;Archaea;Methanobacteriota;Haloferax
+T04025	hgi	Haloferax gibbonsii	Prokaryotes;Archaea;Methanobacteriota;Haloferax
+T08379	hls	Haloferax larsenii	Prokaryotes;Archaea;Methanobacteriota;Haloferax
+T01359	hbo	Halogeometricum borinquense	Prokaryotes;Archaea;Methanobacteriota;Halogeometricum
+T05557	haq	Haloplanus rubicundus CBA1112	Prokaryotes;Archaea;Methanobacteriota;Haloplanus
+T05613	haj	Haloplanus rubicundus CBA1113	Prokaryotes;Archaea;Methanobacteriota;Haloplanus
+T05732	haer	Haloplanus aerogenes	Prokaryotes;Archaea;Methanobacteriota;Haloplanus
+T06334	hra	Haloplanus rallus	Prokaryotes;Archaea;Methanobacteriota;Haloplanus
+T05944	hlm	Halobellus limi	Prokaryotes;Archaea;Methanobacteriota;Halobellus
+T05952	halm	Haloprofundus sp. MHR1	Prokaryotes;Archaea;Methanobacteriota;Haloprofundus
+T00856	hla	Halorubrum lacusprofundi	Prokaryotes;Archaea;Methanobacteriota;Halorubrum
+T05770	halp	Halorubrum sp. PV6	Prokaryotes;Archaea;Methanobacteriota;Halorubrum
+T05834	halb	Halorubrum sp. BOL3-1	Prokaryotes;Archaea;Methanobacteriota;Halorubrum
+T06071	hezz	Halorubrum ezzemoulense	Prokaryotes;Archaea;Methanobacteriota;Halorubrum
+T06658	halq	Halorubrum sp. CBA1229	Prokaryotes;Archaea;Methanobacteriota;Halorubrum
+T07186	hss	Halorubrum ruber	Prokaryotes;Archaea;Methanobacteriota;Halorubrum
+T07841	hsai	Halorubrum salinarum	Prokaryotes;Archaea;Methanobacteriota;Halorubrum
+T08040	hazz	Halorubrum sp. 2020YC2	Prokaryotes;Archaea;Methanobacteriota;Halorubrum
+T05289	srub	Salinigranum rubrum	Prokaryotes;Archaea;Methanobacteriota;Salinigranum
+T05239	hae	Halohasta litchfieldiae	Prokaryotes;Archaea;Methanobacteriota;Halohasta
+T06651	haln	Halolamina sp. CBA1230	Prokaryotes;Archaea;Methanobacteriota;Halolamina
+T06682	halg	Halorarum halophilum	Prokaryotes;Archaea;Methanobacteriota;Halorarum
+T06744	halu	Halorarum salinum	Prokaryotes;Archaea;Methanobacteriota;Halorarum
+T07527	hmp	Halobaculum magnesiiphilum	Prokaryotes;Archaea;Methanobacteriota;Halobaculum
+T07547	hre	Halobaculum roseum	Prokaryotes;Archaea;Methanobacteriota;Halobaculum
+T07963	hrm	Halobaculum rubrum	Prokaryotes;Archaea;Methanobacteriota;Halobaculum
+T08013	hacb	Halobaculum sp. CBA1158	Prokaryotes;Archaea;Methanobacteriota;Halobaculum
+T06283	hdf	Halalkaliarchaeum desulfuricum	Prokaryotes;Archaea;Methanobacteriota;Halalkaliarchaeum
+T09489	haaa	Halalkaliarchaeum sp. AArc-CO	Prokaryotes;Archaea;Methanobacteriota;Halalkaliarchaeum
+T01603	hah	Halophilic archaeon	Prokaryotes;Archaea;Methanobacteriota;unclassified Halobacteriales
+T01154	htu	Haloterrigena turkmenica	Prokaryotes;Archaea;Methanobacteriota;Haloterrigena
+T07070	hsal	Haloterrigena salifodinae	Prokaryotes;Archaea;Methanobacteriota;Haloterrigena
+T07793	hakz	Haloterrigena alkaliphila	Prokaryotes;Archaea;Methanobacteriota;Haloterrigena
+T01176	nmg	Natrialba magadii	Prokaryotes;Archaea;Methanobacteriota;Natrialba
+T01532	hxa	Halopiger xanaduensis	Prokaryotes;Archaea;Methanobacteriota;Halopiger
+T02184	nat	Natrinema sp. J7-2	Prokaryotes;Archaea;Methanobacteriota;Natrinema
+T02425	npe	Natrinema pellirubrum	Prokaryotes;Archaea;Methanobacteriota;Natrinema
+T05974	nvr	Natrinema versiforme	Prokaryotes;Archaea;Methanobacteriota;Natrinema
+T06072	npl	Natrinema pallidum	Prokaryotes;Archaea;Methanobacteriota;Natrinema
+T08017	nay	Natrinema zhouii	Prokaryotes;Archaea;Methanobacteriota;Natrinema
+T06745	haly	Natrinema halophilum	Prokaryotes;Archaea;Methanobacteriota;Natrinema
+T05948	hjt	Natrinema thermotolerans	Prokaryotes;Archaea;Methanobacteriota;Natrinema
+T07116	hlo	Natrinema longum	Prokaryotes;Archaea;Methanobacteriota;Natrinema
+T02383	nge	Natronobacterium gregoryi	Prokaryotes;Archaea;Methanobacteriota;Natronobacterium
+T04669	hlc	Natronobacterium lacisalsi	Prokaryotes;Archaea;Methanobacteriota;Natronobacterium
+T02402	hru	Halovivax ruber	Prokaryotes;Archaea;Methanobacteriota;Halovivax
+T08271	sawl	Natronosalvus rutilus	Prokaryotes;Archaea;Methanobacteriota;Natronosalvus
+T08721	halv	Natronosalvus halobius	Prokaryotes;Archaea;Methanobacteriota;Natronosalvus
+T02426	nou	Natronococcus occultus	Prokaryotes;Archaea;Methanobacteriota;Natronococcus
+T03008	hlr	Halostagnicola larsenii	Prokaryotes;Archaea;Methanobacteriota;Halostagnicola
+T04999	naj	Natrarchaeobaculum aegyptiacum	Prokaryotes;Archaea;Methanobacteriota;Natrarchaeobaculum
+T05593	nag	Natrarchaeobaculum sulfurireducens AArc-Mg	Prokaryotes;Archaea;Methanobacteriota;Natrarchaeobaculum
+T05614	nan	Natrarchaeobaculum sulfurireducens AArc1	Prokaryotes;Archaea;Methanobacteriota;Natrarchaeobaculum
+T09282	nara	Natrialbaceae archaeon AArc-T1-2	Prokaryotes;Archaea;Methanobacteriota;Natrarchaeobaculum
+T05942	nbg	Natronorubrum bangense	Prokaryotes;Archaea;Methanobacteriota;Natronorubrum
+T06256	nas	Natronorubrum aibiense	Prokaryotes;Archaea;Methanobacteriota;Natronorubrum
+T04679	hda	Natronorubrum daqingense	Prokaryotes;Archaea;Methanobacteriota;Natronorubrum
+T04498	nac	Nanohaloarchaea archaeon SG9	Prokaryotes;Archaea;Methanobacteriota;unclassified Nanohaloarchaea
+T07692	melu	Candidatus Methanoliparum sp. LAM-1	Prokaryotes;Archaea;Methanobacteriota;Methanoliparum
+T08077	meam	Methanonatronarchaeum sp. AMET6-2	Prokaryotes;Archaea;Methanobacteriota;Methanonatronarchaeum
+T09224	meae	Methanonatronarchaeum sp. AMET-Sl	Prokaryotes;Archaea;Methanobacteriota;Methanonatronarchaeum
+T00037	tac	Thermoplasma acidophilum	Prokaryotes;Archaea;Thermoplasmatota;Thermoplasma
+T00042	tvo	Thermoplasma volcanium	Prokaryotes;Archaea;Thermoplasmatota;Thermoplasma
+T10514	omr	Oxyplasma meridianum	Prokaryotes;Archaea;Thermoplasmatota;Oxyplasma
+T00177	pto	Picrophilus oshimae	Prokaryotes;Archaea;Thermoplasmatota;Picrophilus
+T02713	fac	Ferroplasma acidarmanus	Prokaryotes;Archaea;Thermoplasmatota;Ferroplasma
+T04783	fai	Ferroplasma acidiphilum	Prokaryotes;Archaea;Thermoplasmatota;Ferroplasma
+T04682	cdiv	Cuniculiplasma divulgatum	Prokaryotes;Archaea;Thermoplasmatota;Cuniculiplasma
+T02532	tar	Thermoplasmatales archaeon BRNA1	Prokaryotes;Archaea;Thermoplasmatota;unclassified Thermoplasmatales
+T02624	max	Methanomethylophilus alvi	Prokaryotes;Archaea;Thermoplasmatota;Methanomethylophilus
+T02692	mer	Candidatus Methanomassiliicoccus intestinalis Issoire-Mx1	Prokaryotes;Archaea;Thermoplasmatota;Methanomassiliicoccus
+T03540	mear	Candidatus Methanoplasma termitum	Prokaryotes;Archaea;Thermoplasmatota;Methanoplasma
+T08253	meuz	Candidatus Methanogranum gryphiswaldense	Prokaryotes;Archaea;Thermoplasmatota;Methanogranum
+T04272	marc	Methanogenic archaeon ISO4-H5	Prokaryotes;Archaea;Thermoplasmatota;unclassified Thermoplasmata
+T01180	abi	Aciduliprofundum boonei	Prokaryotes;Archaea;Thermoplasmatota;Aciduliprofundum
+T02396	acf	Aciduliprofundum sp. MAR08-339	Prokaryotes;Archaea;Thermoplasmatota;Aciduliprofundum
+T00023	ape	Aeropyrum pernix	Prokaryotes;Archaea;Thermoproteota;Aeropyrum
+T02858	acj	Aeropyrum camini	Prokaryotes;Archaea;Thermoproteota;Aeropyrum
+T00485	smr	Staphylothermus marinus	Prokaryotes;Archaea;Thermoproteota;Staphylothermus
+T01249	shc	Staphylothermus hellenicus	Prokaryotes;Archaea;Thermoproteota;Staphylothermus
+T00587	iho	Ignicoccus hospitalis	Prokaryotes;Archaea;Thermoproteota;Ignicoccus
+T04205	iis	Ignicoccus islandicus	Prokaryotes;Archaea;Thermoproteota;Ignicoccus
+T08506	ipc	Ignicoccus pacificus	Prokaryotes;Archaea;Thermoproteota;Ignicoccus
+T00817	dka	Desulfurococcus amylolyticus 1221n	Prokaryotes;Archaea;Thermoproteota;Desulfurococcus
+T02136	dfd	Desulfurococcus amylolyticus DSM 16532	Prokaryotes;Archaea;Thermoproteota;Desulfurococcus
+T01406	dmu	Desulfurococcus mucosus	Prokaryotes;Archaea;Thermoproteota;Desulfurococcus
+T01237	tag	Thermosphaera aggregans	Prokaryotes;Archaea;Thermoproteota;Thermosphaera
+T10865	tcs	Thermosphaera chiliense	Prokaryotes;Archaea;Thermoproteota;Thermosphaera
+T01307	iag	Ignisphaera aggregans	Prokaryotes;Archaea;Thermoproteota;Ignisphaera
+T02127	thg	Thermogladius calderae	Prokaryotes;Archaea;Thermoproteota;Thermogladius
+T00468	hbu	Hyperthermus butylicus	Prokaryotes;Archaea;Thermoproteota;Hyperthermus
+T01620	pfm	Pyrolobus fumarii	Prokaryotes;Archaea;Thermoproteota;Pyrolobus
+T04114	pdl	Pyrodictium delaneyi	Prokaryotes;Archaea;Thermoproteota;Pyrodictium
+T09712	pabi	Pyrodictium abyssi	Prokaryotes;Archaea;Thermoproteota;Pyrodictium
+T09484	pare	Pyrofollis japonicus	Prokaryotes;Archaea;Thermoproteota;Pyrofollis
+T00062	sto	Sulfurisphaera tokodaii	Prokaryotes;Archaea;Thermoproteota;Sulfurisphaera
+T06310	soh	Sulfurisphaera ohwakuensis	Prokaryotes;Archaea;Thermoproteota;Sulfurisphaera
+T10807	sjv	Sulfurisphaera javensis	Prokaryotes;Archaea;Thermoproteota;Sulfurisphaera
+T00054	sso	Saccharolobus solfataricus P2	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T02126	sol	Saccharolobus solfataricus 98/2	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T03910	ssoa	Saccharolobus solfataricus SULA	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T03911	ssol	Saccharolobus solfataricus SARC-B	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T03912	ssof	Saccharolobus solfataricus SARC-C	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T07357	sshi	Saccharolobus shibatae	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T07710	scas	Saccharolobus caldissimus	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T00889	sis	Saccharolobus islandicus L.S.2.15	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T00890	sia	Saccharolobus islandicus M.14.25	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T00900	sim	Saccharolobus islandicus M.16.27	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T00906	sid	Saccharolobus islandicus M.16.4	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T00901	siy	Saccharolobus islandicus Y.G.57.14	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T00902	sin	Saccharolobus islandicus Y.N.15.51	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T01158	sii	Saccharolobus islandicus L.D.8.5	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T01952	sih	Saccharolobus islandicus HVE10/4	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T01953	sir	Saccharolobus islandicus REY15A	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T02620	sic	Saccharolobus islandicus LAL14/1	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T04516	sula	Saccharolobus sp. A20	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T06918	sule	Saccharolobus sp. E5-1-F	Prokaryotes;Archaea;Thermoproteota;Saccharolobus
+T00251	sai	Sulfolobus acidocaldarius DSM 639	Prokaryotes;Archaea;Thermoproteota;Sulfolobus
+T02452	sacn	Sulfolobus acidocaldarius N8	Prokaryotes;Archaea;Thermoproteota;Sulfolobus
+T02453	sacr	Sulfolobus acidocaldarius Ron12/I	Prokaryotes;Archaea;Thermoproteota;Sulfolobus
+T02975	sacs	Sulfolobus acidocaldarius SUSAZ	Prokaryotes;Archaea;Thermoproteota;Sulfolobus
+T07647	sulo	Sulfolobus sp. E11-6	Prokaryotes;Archaea;Thermoproteota;Sulfolobus
+T07725	sull	Sulfolobus sp. S-194	Prokaryotes;Archaea;Thermoproteota;Sulfolobus
+T00509	mse	Metallosphaera sedula DSM 5348	Prokaryotes;Archaea;Thermoproteota;Metallosphaera
+T08286	memj	Metallosphaera sedula MJ1HA	Prokaryotes;Archaea;Thermoproteota;Metallosphaera
+T01467	mcn	Metallosphaera cuprina	Prokaryotes;Archaea;Thermoproteota;Metallosphaera
+T05471	mhk	Metallosphaera hakonensis JCM 8857 = DSM 7519	Prokaryotes;Archaea;Thermoproteota;Metallosphaera
+T05966	mpru	Metallosphaera prunae	Prokaryotes;Archaea;Thermoproteota;Metallosphaera
+T06642	mten	Metallosphaera tengchongensis	Prokaryotes;Archaea;Thermoproteota;Metallosphaera
+T07999	mjn	Metallosphaera javensis	Prokaryotes;Archaea;Thermoproteota;Metallosphaera
+T01493	aho	Acidianus hospitalis	Prokaryotes;Archaea;Thermoproteota;Acidianus
+T04836	aman	Acidianus manzaensis	Prokaryotes;Archaea;Thermoproteota;Acidianus
+T05472	abri	Acidianus brierleyi	Prokaryotes;Archaea;Thermoproteota;Acidianus
+T05487	asul	Acidianus sulfidivorans	Prokaryotes;Archaea;Thermoproteota;Acidianus
+T06309	aamb	Acidianus ambivalens	Prokaryotes;Archaea;Thermoproteota;Acidianus
+T07980	acih	Acidianus sp. HS-5	Prokaryotes;Archaea;Thermoproteota;Acidianus
+T05813	sacd	Sulfodiicoccus acidiphilus	Prokaryotes;Archaea;Thermoproteota;Sulfodiicoccus
+T06313	sazo	Stygiolobus azoricus	Prokaryotes;Archaea;Thermoproteota;Stygiolobus
+T07597	csty	Stygiolobus caldivivus	Prokaryotes;Archaea;Thermoproteota;Stygiolobus
+T06394	step	Sulfuracidifex tepidarius	Prokaryotes;Archaea;Thermoproteota;Sulfuracidifex
+T09529	smet	Sulfuracidifex metallicus	Prokaryotes;Archaea;Thermoproteota;Sulfuracidifex
+T08110	sahs	Sulfolobales archaeon HS-7	Prokaryotes;Archaea;Thermoproteota;unclassified Sulfolobales
+T00073	pai	Pyrobaculum aerophilum	Prokaryotes;Archaea;Thermoproteota;Pyrobaculum
+T00444	pis	Pyrobaculum islandicum	Prokaryotes;Archaea;Thermoproteota;Pyrobaculum
+T00483	pcl	Pyrobaculum calidifontis	Prokaryotes;Archaea;Thermoproteota;Pyrobaculum
+T00503	pas	Pyrobaculum arsenaticum	Prokaryotes;Archaea;Thermoproteota;Pyrobaculum
+T01670	pyr	Pyrobaculum ferrireducens	Prokaryotes;Archaea;Thermoproteota;Pyrobaculum
+T01735	pog	Pyrobaculum oguniense	Prokaryotes;Archaea;Thermoproteota;Pyrobaculum
+T00682	tne	Pyrobaculum neutrophilum	Prokaryotes;Archaea;Thermoproteota;Pyrobaculum
+T04013	pyw	Pyrobaculum sp. WP30	Prokaryotes;Archaea;Thermoproteota;Pyrobaculum
+T00611	cma	Caldivirga maquilingensis	Prokaryotes;Archaea;Thermoproteota;Caldivirga
+T01641	ttn	Thermoproteus tenax	Prokaryotes;Archaea;Thermoproteota;Thermoproteus
+T01460	tuz	Thermoproteus uzoniensis	Prokaryotes;Archaea;Thermoproteota;Thermoproteus
+T01313	vdi	Vulcanisaeta distributa	Prokaryotes;Archaea;Thermoproteota;Vulcanisaeta
+T01440	vmo	Vulcanisaeta moutnovskia	Prokaryotes;Archaea;Thermoproteota;Vulcanisaeta
+T08588	vso	Vulcanisaeta souniana	Prokaryotes;Archaea;Thermoproteota;Vulcanisaeta
+T00446	tpe	Thermofilum pendens	Prokaryotes;Archaea;Thermoproteota;Thermofilum
+T02802	thb	Thermofilum adornatum 1910b	Prokaryotes;Archaea;Thermoproteota;Thermofilum
+T03526	tcb	Thermofilum adornatum 1505	Prokaryotes;Archaea;Thermoproteota;Thermofilum
+T03924	thf	Infirmifilum uzonense	Prokaryotes;Archaea;Thermoproteota;Infirmifilum
+T06910	thel	Infirmifilum lucidum	Prokaryotes;Archaea;Thermoproteota;Infirmifilum
+T01283	asc	Acidilobus saccharovorans	Prokaryotes;Archaea;Thermoproteota;Acidilobus
+T05595	acia	Acidilobus sp. 7A	Prokaryotes;Archaea;Thermoproteota;Acidilobus
+T02380	clg	Caldisphaera lagunensis	Prokaryotes;Archaea;Thermoproteota;Caldisphaera
+T01936	ffo	Fervidicoccus fontis	Prokaryotes;Archaea;Thermoproteota;Fervidicoccus
+T00668	kcr	Candidatus Korarchaeum cryptofilum	Prokaryotes;Archaea;Thermoproteota;Korarchaeum
+T10956	mvj	Candidatus Methanosuratincola verstraetei	Prokaryotes;Archaea;Thermoproteota;Methanosuratincola
+T00626	nmr	Nitrosopumilus maritimus	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T02303	nir	Candidatus Nitrosopumilus sediminis	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T02304	nkr	Candidatus Nitrosopumilus koreensis	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T03656	nid	Nitrosopumilus piranensis	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T03758	nin	Nitrosopumilus adriaticus	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T06175	niw	Candidatus Nitrosopumilus sp. SW	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T06688	ncl	Nitrosopumilus cobalaminigenes	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T06689	nox	Nitrosopumilus oxyclinae	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T06690	nue	Nitrosopumilus ureiphilus	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T07707	nip	Nitrosopumilus sp. K4	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T08647	nzt	Nitrosopumilus zosterae	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopumilus
+T04846	nct	Candidatus Nitrosomarinus catalinensis	Prokaryotes;Archaea;Nitrososphaerota;Nitrosomarinus
+T06694	nic	Nitrosarchaeum sp. AC2	Prokaryotes;Archaea;Nitrososphaerota;Nitrosarchaeum
+T02305	nga	Candidatus Nitrososphaera gargensis	Prokaryotes;Archaea;Nitrososphaerota;Nitrososphaera
+T03200	nvn	Nitrososphaera viennensis	Prokaryotes;Archaea;Nitrososphaerota;Nitrososphaera
+T03224	nev	Candidatus Nitrososphaera evergladensis	Prokaryotes;Archaea;Nitrososphaerota;Nitrososphaera
+T04185	taa	Candidatus Nitrosocosmicus oleophilus	Prokaryotes;Archaea;Nitrososphaerota;Nitrosocosmicus
+T05935	nfn	Candidatus Nitrosocosmicus franklandianus	Prokaryotes;Archaea;Nitrososphaerota;Nitrosocosmicus
+T05329	ncv	Candidatus Nitrosocaldus cavascurensis	Prokaryotes;Archaea;Nitrososphaerota;Nitrosocaldus
+T04889	ndv	Nitrosotalea devaniterrae	Prokaryotes;Archaea;Nitrososphaerota;Nitrosotalea
+T01380	csy	Cenarchaeum symbiosum	Prokaryotes;Archaea;Nitrososphaerota;Cenarchaeum
+T02904	csu	Candidatus Caldarchaeum subterraneum	Prokaryotes;Archaea;Nitrososphaerota;Caldarchaeum
+T03537	nbv	Candidatus Nitrosopelagicus brevis	Prokaryotes;Archaea;Nitrososphaerota;Nitrosopelagicus
+T03883	tah	Candidatus Nitrosotenuis cloacae	Prokaryotes;Archaea;Nitrososphaerota;Nitrosotenuis
+T07741	niu	Candidatus Nitrosotenuis sp. DW1	Prokaryotes;Archaea;Nitrososphaerota;Nitrosotenuis
+T09234	nck	Candidatus Nitrosotenuis chungbukensis	Prokaryotes;Archaea;Nitrososphaerota;Nitrosotenuis
+T06635	ccai	Conexivisphaera calida	Prokaryotes;Archaea;Nitrososphaerota;Conexivisphaera
+T04065	barc	Candidatus Bathyarchaeota archaeon BA1	Prokaryotes;Archaea;Bathyarchaeota;unclassified Bathyarchaeota
+T04066	barb	Candidatus Bathyarchaeota archaeon BA2	Prokaryotes;Archaea;Bathyarchaeota;unclassified Bathyarchaeota
+T00152	neq	Nanoarchaeum equitans	Prokaryotes;Archaea;Nanobdellota;Nanoarchaeum
+T04255	naa	Candidatus Nanopusillus acidilobi	Prokaryotes;Archaea;Nanobdellota;Nanopusillus
+T08382	naer	Nanobdella aerobiophila	Prokaryotes;Archaea;Nanobdellota;Nanobdella
+T05015	marh	Candidatus Mancarchaeum acidiphilum Mia14	Prokaryotes;Archaea;Microcaldota;Mancarchaeum
+T06942	flt	Candidatus Fermentimicrarchaeum limneticum	Prokaryotes;Archaea;Microcaldota;Fermentimicrarchaeum
+T07038	miy	Candidatus Micrarchaeum sp. A_DKE	Prokaryotes;Archaea;Microcaldota;Micrarchaeum
+T10609	marv	Microcaldota archaeon	Prokaryotes;Archaea;Microcaldota;unclassified Microcaldota
+T07315	ncon	Candidatus Nanohalobium constans	Prokaryotes;Archaea;Nanohalarchaeota;Nanohalobium
+T10160	nocc	Candidatus Nanohalococcus occultus	Prokaryotes;Archaea;Nanohalarchaeota;Nanohalococcus
+T10381	nhf	Candidatus Nanohalovita haloferacivicina	Prokaryotes;Archaea;Nanohalarchaeota;Nanohalovita
+T10191	war	Candidatus Woesearchaeota archaeon NC_groundwater_85_Ag_S-0.1um_31_13	Prokaryotes;Archaea;Woesearchaeota;unclassified Woesearchaeota
+T04015	loki	Candidatus Lokiarchaeum sp. GC14_75	Prokaryotes;Archaea;Promethearchaeota;Lokiarchaeum
+T09593	lob	Candidatus Lokiarchaeum ossiferum	Prokaryotes;Archaea;Promethearchaeota;Lokiarchaeum
+T06555	psyt	Promethearchaeum syntrophicum	Prokaryotes;Archaea;Promethearchaeota;Promethearchaeum
+T09928	oyw	Candidatus Odinarchaeum yellowstonii	Prokaryotes;Archaea;Odinarchaeota;Odinarchaeum
+T03835	agw	Archaeon GW2011_AR10	Prokaryotes;Archaea;unclassified Archaea
+T03843	arg	Archaeon GW2011_AR20	Prokaryotes;Archaea;unclassified Archaea
